@@ -1,0 +1,9 @@
+/target/
+/.scratch/
+/.tmpdocs/
+/.tmp_fetch.py
+/dist/
+*.pdb
+*.ilk
+/*.exe
+/PDFRePWD_v*.exe
